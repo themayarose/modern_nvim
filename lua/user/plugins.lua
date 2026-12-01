@@ -626,5 +626,5 @@ require("scrollbar").setup()
 
 -- treesitter
 
-require('nvim-treesitter').install { 'c_sharp', 'razor', 'html', 'rust', 'lua' }
+require('nvim-treesitter').install { 'c_sharp', 'rust', 'razor', 'html', 'lua' }
 

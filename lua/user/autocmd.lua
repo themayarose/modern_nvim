@@ -17,7 +17,7 @@ vim.api.nvim_create_autocmd('TermOpen', {
 vim.api.nvim_create_autocmd('BufReadPost', {
     pattern = 'quickfix',
     callback = function ()
-        vim.keymap.set('n', '<cr>', '<cr>', { buf = 0 })
+        vim.keymap.set('n', '<cr>', '<cr>:cclose<cr>', { buf = 0 })
     end
 })
 
