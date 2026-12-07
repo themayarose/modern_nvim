@@ -46,7 +46,7 @@ vim.api.nvim_create_autocmd("PackChanged", {
 })
 
 vim.api.nvim_create_autocmd('FileType', {
-    pattern = { 'cs', 'rs', 'razor', 'html', 'html' },
+    pattern = { 'cs', 'rust', 'razor', 'html', 'html' },
     callback = function() vim.treesitter.start() end,
 })
 
